@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Darling</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <div class="contenedor">
+      <section class="about-hero">
+        <div>
+          <p class="seccion__eyebrow">About us</p>
+          <h1 class="seccion__titulo" style="margin-bottom:16px">Nuestra historia</h1>
+          <p class="seccion__texto">
+            Darling nació de una idea simple: la joyería fina no debería sentirse
+            inalcanzable. Desde 2018 diseñamos piezas en oro de 18k pensadas para
+            acompañar momentos importantes y también el día a día, con un proceso
+            artesanal y materiales que envejecen bien con el tiempo.
+          </p>
+        </div>
+        <div class="hero__visual" style="border-radius:var(--radio)">
+          <img src="imagenes/aretesverdes.png" alt="Detalle artesanal de una pieza Darling" />
+        </div>
+      </section>
+    </div>
+
+    <section class="seccion" style="background:#fff">
+      <div class="contenedor">
+        <div class="seccion__encabezado">
+          <p class="seccion__eyebrow">Designers</p>
+          <h2 class="seccion__titulo">Designed at Darling</h2>
+          <p class="seccion__texto">El equipo detrás de cada pieza.</p>
+        </div>
+        <div class="equipo">
+          <div class="equipo__miembro">
+            <div class="equipo__avatar">SH</div>
+            <p><strong>Sofía Herrera</strong></p>
+            <p class="seccion__texto">Directora de diseño</p>
+          </div>
+          <div class="equipo__miembro">
+            <div class="equipo__avatar">ML</div>
+            <p><strong>Mateo López</strong></p>
+            <p class="seccion__texto">Orfebre principal</p>
+          </div>
+          <div class="equipo__miembro">
+            <div class="equipo__avatar">RV</div>
+            <p><strong>Renata Vargas</strong></p>
+            <p class="seccion__texto">Dirección creativa</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script type="module">
+    import { iniciarLayout } from "./js/layout.js";
+    iniciarLayout();
+  </script>
+</body>
+</html>

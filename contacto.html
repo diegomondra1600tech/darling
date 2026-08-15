@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Darling</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <div class="contenedor">
+      <div class="seccion__encabezado" style="text-align:left; margin:40px 0 0">
+        <p class="seccion__eyebrow">Get in touch</p>
+        <h1 class="seccion__titulo">Contact Our Team</h1>
+      </div>
+
+      <div class="contacto-layout">
+        <form id="form-contacto" class="formulario">
+          <div class="campo">
+            <label for="c-nombre">Nombre</label>
+            <input type="text" id="c-nombre" required />
+          </div>
+          <div class="campo">
+            <label for="c-email">Correo electrónico</label>
+            <input type="email" id="c-email" required />
+          </div>
+          <div class="campo">
+            <label for="c-mensaje">Mensaje</label>
+            <textarea id="c-mensaje" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="boton boton--dorado boton--ancho">Enviar mensaje</button>
+          <p id="mensaje-contacto" class="mensaje-exito" hidden>
+            ¡Gracias! Te responderemos pronto.
+          </p>
+        </form>
+
+        <aside class="contacto-info">
+          <div>
+            <h3>Dirección</h3>
+            <p>San José, Costa Rica</p>
+          </div>
+          <div>
+            <h3>Teléfono</h3>
+            <p>+506 0000 0000</p>
+          </div>
+          <div>
+            <h3>Correo</h3>
+            <p>hola@darling.com</p>
+          </div>
+          <div>
+            <h3>Horario</h3>
+            <p>Lunes a sábado, 9am – 6pm</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script type="module">
+    import { iniciarLayout } from "./js/layout.js";
+    iniciarLayout();
+
+    const formulario = document.getElementById("form-contacto");
+    const mensaje = document.getElementById("mensaje-contacto");
+
+    formulario.addEventListener("submit", (evento) => {
+      evento.preventDefault();
+      mensaje.hidden = false;
+      formulario.reset();
+    });
+  </script>
+</body>
+</html>

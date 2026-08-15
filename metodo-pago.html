@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Método de pago — Darling</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <div class="contenedor" style="padding:50px 24px 90px; max-width:560px">
+      <div class="seccion__encabezado" style="text-align:left">
+        <p class="seccion__eyebrow">Checkout</p>
+        <h1 class="seccion__titulo">Método de pago</h1>
+        <p class="seccion__texto">
+          Formulario simulado con fines académicos: no se procesa ningún pago real.
+        </p>
+      </div>
+
+      <p style="margin:20px 0; font-weight:700; color:var(--verde-oscuro)">
+        Total a pagar: <span id="pago-total">$0.00</span>
+      </p>
+
+      <form id="form-pago" class="formulario formulario--dos-columnas">
+        <div class="campo campo--completo">
+          <label for="input-nombre-tarjeta">Nombre en la tarjeta</label>
+          <input type="text" id="input-nombre-tarjeta" name="nombreTarjeta" required />
+        </div>
+
+        <div class="campo campo--completo">
+          <label for="input-numero-tarjeta">Número de tarjeta</label>
+          <input
+            type="text"
+            id="input-numero-tarjeta"
+            name="numeroTarjeta"
+            placeholder="0000 0000 0000 0000"
+            maxlength="19"
+            required
+          />
+        </div>
+
+        <div class="campo">
+          <label for="input-vencimiento">Vencimiento</label>
+          <input type="text" id="input-vencimiento" name="vencimiento" placeholder="MM/AA" required />
+        </div>
+
+        <div class="campo">
+          <label for="input-cvv">CVV</label>
+          <input type="text" id="input-cvv" name="cvv" maxlength="4" required />
+        </div>
+
+        <div class="campo campo--completo">
+          <button type="submit" class="boton boton--dorado boton--ancho">Confirmar pago</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script type="module" src="js/pages/metodo-pago.js"></script>
+</body>
+</html>
